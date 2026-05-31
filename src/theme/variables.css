@@ -1,0 +1,74 @@
+:root {
+  --ion-color-primary: #ff6a00;
+  --ion-color-primary-rgb: 255, 106, 0;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #e05d00;
+  --ion-color-primary-tint: #ff7919;
+
+  --ion-color-secondary: #1a1a1a;
+  --ion-color-secondary-rgb: 26, 26, 26;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #171717;
+  --ion-color-secondary-tint: #313131;
+
+  --ion-color-tertiary: #6b7280;
+  --ion-color-tertiary-rgb: 107, 114, 128;
+  --ion-color-tertiary-contrast: #ffffff;
+  --ion-color-tertiary-contrast-rgb: 255, 255, 255;
+  --ion-color-tertiary-shade: #5e646f;
+  --ion-color-tertiary-tint: #7a808b;
+
+  --ion-color-success: #16a34a;
+  --ion-color-success-rgb: 22, 163, 74;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #138f41;
+  --ion-color-success-tint: #2dac5c;
+
+  --ion-color-warning: #f59e0b;
+  --ion-color-warning-rgb: 245, 158, 11;
+  --ion-color-warning-contrast: #1a1a1a;
+  --ion-color-warning-contrast-rgb: 26, 26, 26;
+  --ion-color-warning-shade: #d88b0a;
+  --ion-color-warning-tint: #f6a823;
+
+  --ion-color-danger: #dc2626;
+  --ion-color-danger-rgb: 220, 38, 38;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #c22121;
+  --ion-color-danger-tint: #e03c3c;
+
+  --ion-color-medium: #9ca3af;
+  --ion-color-medium-rgb: 156, 163, 175;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #898f9a;
+  --ion-color-medium-tint: #a6acb7;
+
+  --ion-color-light: #f4f5f7;
+  --ion-color-light-rgb: 244, 245, 247;
+  --ion-color-light-contrast: #1a1a1a;
+  --ion-color-light-contrast-rgb: 26, 26, 26;
+  --ion-color-light-shade: #d7d8d9;
+  --ion-color-light-tint: #f5f6f8;
+
+  --ion-color-dark: #0d0d0d;
+  --ion-color-dark-rgb: 13, 13, 13;
+  --ion-color-dark-contrast: #ffffff;
+  --ion-color-dark-contrast-rgb: 255, 255, 255;
+  --ion-color-dark-shade: #0b0b0b;
+  --ion-color-dark-tint: #252525;
+
+  --ion-background-color: #f4f5f7;
+  --ion-background-color-rgb: 244, 245, 247;
+  --ion-text-color: #1a1a1a;
+  --ion-text-color-rgb: 26, 26, 26;
+  --ion-font-family: 'Inter', 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+
+  --nova-radius: 16px;
+  --nova-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --nova-shadow-strong: 0 8px 30px rgba(0, 0, 0, 0.18);
+}

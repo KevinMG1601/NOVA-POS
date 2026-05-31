@@ -1,0 +1,67 @@
+.nova-gradient {
+  background: linear-gradient(135deg, #0d0d0d 0%, #1a1a1a 60%, #2a1500 100%);
+}
+
+.nova-card {
+  border-radius: var(--nova-radius);
+  box-shadow: var(--nova-shadow);
+  background: #ffffff;
+}
+
+.nova-brand {
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.nova-brand span {
+  color: var(--ion-color-primary);
+}
+
+.nova-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  padding: 14px;
+}
+
+@media (min-width: 768px) {
+  .nova-grid {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  }
+}
+
+@media (min-width: 1200px) {
+  .nova-grid {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  }
+}
+
+.nova-empty {
+  text-align: center;
+  color: var(--ion-color-medium);
+  padding: 40px 20px;
+}
+
+.nova-pressable {
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.nova-pressable:active {
+  transform: scale(0.98);
+}
+
+.kitchen-bg {
+  --background: #0d0d0d;
+}
+
+.kitchen-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  padding: 18px;
+}
+
+.text-strike {
+  text-decoration: line-through;
+  opacity: 0.55;
+}
